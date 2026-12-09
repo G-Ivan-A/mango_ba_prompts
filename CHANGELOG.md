@@ -19,9 +19,10 @@ temperature: 0.1
 
 - Issue #517 / PR #519. [Разбор трёх прогонов A-IN](docs/analysis/2026-12-09-bcreq-a-in-opencode-run-review.md)
   с агрегатами AI FinOps. [RFC-RT-004](docs/rfc/2026-12-runtime-a-in-source-and-completeness.md)
-  предлагает ранний план источников и проверку полноты в OpenCode.
-  [ADR-021](docs/adr/2026-12-adr-021-runtime-a-in-evidence-gates.md)
-  содержит постановку для runtime после решения владельца.
+  принят с ранним планом источников, определением продукта по данным задачи
+  и проверкой полноты в OpenCode. [ADR-021](docs/adr/2026-12-adr-021-runtime-a-in-evidence-gates.md)
+  принят с отдельной квалификацией доверенного интерфейса по BL-132
+  перед запуском реализации в runtime.
 
 - M2: [PR runtime #32](https://github.com/G-Ivan-A/mango-ba-ai-runtime/pull/32) доставил 135 артефактов SSOT этапа 1.
   В бэклоге BL-185…BL-188 и BL-246 отмечены `DONE`, BL-190 — `TODO`.

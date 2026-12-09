@@ -1,11 +1,12 @@
 ---
 status: draft
-version: 0.1
+version: 0.2
 updated: 2026-12-09
 ai-generated: true
 type: analysis
 related_issues:
   - "https://github.com/G-Ivan-A/mango_ba_prompts/issues/517"
+  - "https://github.com/G-Ivan-A/mango_ba_prompts/pull/519#issuecomment-7558068183"
 related_artifacts:
   - docs/rfc/2026-12-runtime-a-in-source-and-completeness.md
   - experiments/issue_517/export-metrics.json
@@ -178,3 +179,47 @@ AgentX измеряет распределения длин входов и вы
 BCREQ пороги из этих отчётов не переносим.
 [AgentX v1.0](https://inferencex.semianalysis.com/blog/agentx-inferencexv3-does-cuda-moat),
 [DX Q3](https://getdx.com/report/state-of-ai-impact-in-engineering-q3-report/).
+
+## 6. Сверка обзора runtime с источниками M2
+
+Срез владельца `e5747df` совпадает с текущим `main` runtime на дату
+сверки. Обзор описывает пакет v0.10, локальный SSOT, граф из 12 узлов,
+диалоговый G-human и назначение продуктовых меток БЗ. Контракт C-IN
+допускает три класса и проверяет принадлежность функции к классу.
+Граф MVP фиксирует `contact-center`. Перенос этого значения в
+универсальный запуск A-IN сузил бы поиск и мог исключить источники другого
+класса. В §2.1 RFC и E2 добавлены выбор по контексту задачи и проверки для
+разных классов, неизвестной принадлежности и смежных продуктов.
+[Граф M2](https://github.com/G-Ivan-A/mango-ba-ai-runtime/blob/e5747dfc56fe4955241d18da942fe9f17421e0ea/routes/rg-bcreq-v1.yaml#L5-L28) ·
+[Контракт C-IN](https://github.com/G-Ivan-A/mango-ba-ai-runtime/blob/e5747dfc56fe4955241d18da942fe9f17421e0ea/contracts/c-in.md#L42-L66) ·
+[Навигация по БЗ](https://github.com/G-Ivan-A/mango-ba-ai-runtime/blob/e5747dfc56fe4955241d18da942fe9f17421e0ea/docs/kb/USAGE.md) ·
+[§2.1 RFC](../rfc/2026-12-runtime-a-in-source-and-completeness.md#21-источники-и-продуктовая-принадлежность)
+
+Канонический начальный уровень, который обзор называет `ST-0 ATTESTED`,
+имеет ID `ST-0-ATTACHED`. Недоступный уровень можно пропустить с
+`ACCESS_GAP`. Если в результате отсутствует обязательное основание для
+гейта, переход блокируется по правилам RFC. Маршрут MVP и процесс
+`/a-in` имеют собственные схемы шагов и гейтов.
+[Уровни источников](https://github.com/G-Ivan-A/mango-ba-ai-runtime/blob/e5747dfc56fe4955241d18da942fe9f17421e0ea/taxonomy/source-tiers.yaml#L53-L79) ·
+[Карточка оркестратора](https://github.com/G-Ivan-A/mango-ba-ai-runtime/blob/e5747dfc56fe4955241d18da942fe9f17421e0ea/.opencode/agents/bcreq-orchestrator.md)
+
+Smoke на срезе M2 прошёл для V1 1.19.6 и V2 2.4.2 с проектным
+`opencode.json`. Он проверил обнаружение зеркала навыков, загрузку
+агентов и расчёт прав. Известная совместимость относится к этим версиям.
+Диалект и способы доступа к read-only MCP в среде владельца на 2.4.3,
+включая зависимость от Code Mode, требуют проверки BL-132. Тесты M2
+работают на Python. Доступность Python, пакетов и корпоративных
+подключений на АРМ остаётся условием проверки среды владельца.
+[Матрица CI](https://github.com/G-Ivan-A/mango-ba-ai-runtime/actions/runs/46124076352) ·
+[Тест OpenCode](https://github.com/G-Ivan-A/mango-ba-ai-runtime/blob/e5747dfc56fe4955241d18da942fe9f17421e0ea/tests/opencode_smoke.py) ·
+[BL-132](../../pr-ops/backlog-ba-model.md#bl-132-квалификация-закреплённой-версии-opencode-по-p01p08)
+
+Проверка исходников кандидата V1 1.19.6 выявила структурированный ответ
+`question.reply` и событие с `sessionID`, `requestID` и ответами.
+В событии есть связь с вопросом, сведения об инициаторе отсутствуют.
+Полномочия БА и защита журнала требуют отдельной проверки сверх объёма
+smoke M2.
+Закреплённая версия BL-132 и результат квалификации пока отсутствуют.
+Статус перехода к реализации — `BLOCKED`.
+[Обработчик OpenCode v1.19.6](https://github.com/anomalyco/opencode/blob/v1.19.6/packages/opencode/src/question/index.ts#L114-L131) ·
+[Критерии квалификации](../rfc/2026-12-runtime-a-in-source-and-completeness.md#51-доверенная-проверка-opencode)

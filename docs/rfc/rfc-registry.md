@@ -365,7 +365,7 @@ BL-164, `deferred (triggered)` до оценки тендерного ТЗ.
 
 | RFC | Предложение | Основание | Статус | Постановка |
 | --- | --- | --- | --- | --- |
-| [RFC-RT-004](2026-12-runtime-a-in-source-and-completeness.md) | Ранний план источников, проверка полноты обоих маршрутов A-IN и AI FinOps в Stage 2 (Р-RT-23…26) | [Три прогона и сравнение стиля](../analysis/2026-12-09-bcreq-a-in-opencode-run-review.md), [#517](https://github.com/G-Ivan-A/mango_ba_prompts/issues/517) | `proposed`, решение владельца ожидается | [ADR-021](../adr/2026-12-adr-021-runtime-a-in-evidence-gates.md#постановка-для-runtime), [PR #519](https://github.com/G-Ivan-A/mango_ba_prompts/pull/519) |
+| [RFC-RT-004](2026-12-runtime-a-in-source-and-completeness.md) | Ранний план источников, проверка полноты обоих маршрутов A-IN и AI FinOps в Stage 2 (Р-RT-23…26) | [Три прогона и сравнение стиля](../analysis/2026-12-09-bcreq-a-in-opencode-run-review.md), [#517](https://github.com/G-Ivan-A/mango_ba_prompts/issues/517), [решение владельца](https://github.com/G-Ivan-A/mango_ba_prompts/pull/519#issuecomment-7558068183) | `accepted`, для Р-RT-25 требуется квалификация BL-132 | [ADR-021](../adr/2026-12-adr-021-runtime-a-in-evidence-gates.md#постановка-для-runtime), [PR #519](https://github.com/G-Ivan-A/mango_ba_prompts/pull/519) |
 
 ## Публикация промптов потока BCREQ (источник: issue #454)
 
