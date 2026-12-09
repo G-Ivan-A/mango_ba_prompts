@@ -1,0 +1,325 @@
+{
+  "A": {
+    "source_sha256": "2c6f054b84fb6e68be95b7e522e20f8c1a2b44bc2923e22bae17b478ef1c98ad",
+    "history_turns": 298,
+    "conversation": {
+      "first_turn": 0,
+      "last_turn": 241,
+      "start_utc": "2026-11-26T12:45:35+00:00",
+      "end_utc": "2026-12-07T16:41:10+00:00",
+      "elapsed_seconds": 964535,
+      "active_window_seconds": 58334,
+      "user_turns": 121,
+      "assistant_turns": 121,
+      "input_tokens": 51620235,
+      "output_tokens": 516669,
+      "assistant_turns_with_input_usage": 117,
+      "assistant_turns_with_output_usage": 117,
+      "standalone_end_markers": {
+        "AIN-01": [
+          5
+        ],
+        "AIN-02": [
+          7
+        ],
+        "AIN-03": [
+          9
+        ],
+        "AIN-04": [
+          11
+        ],
+        "AIN-05": [
+          13
+        ],
+        "AIN-06": [
+          15
+        ],
+        "AIN-07": [
+          17
+        ],
+        "AIN-08": [
+          19
+        ],
+        "AIN-09": [
+          21
+        ],
+        "AIN-10": [
+          25,
+          55
+        ],
+        "AIN-11": [
+          29,
+          57
+        ],
+        "AIN-12": [
+          35
+        ],
+        "AIN-13": [
+          37,
+          63
+        ],
+        "AIN-14": [
+          43,
+          45
+        ],
+        "AIN-15": [
+          47,
+          65,
+          67
+        ],
+        "AIN-16": [
+          69
+        ],
+        "AIN-17": [
+          77
+        ],
+        "AIN-18": [
+          79
+        ],
+        "AIN-19": [
+          81,
+          83
+        ],
+        "AIN-20": [
+          85
+        ],
+        "AIN-21": [
+          87
+        ],
+        "AIN-22": [
+          89
+        ],
+        "AIN-24": [
+          93
+        ],
+        "Ш-6": [
+          109
+        ]
+      },
+      "repeat_end_markers": 7,
+      "compound_end_markers": {
+        "AIN-08/09": [
+          53
+        ],
+        "Ш-3/Ш-4": [
+          103
+        ]
+      },
+      "web_phase_turns": [
+        17,
+        19,
+        27,
+        49,
+        51,
+        131
+      ]
+    },
+    "a_in_window": {
+      "first_turn": 0,
+      "last_turn": 95,
+      "start_utc": "2026-11-26T12:45:35+00:00",
+      "end_utc": "2026-12-01T07:19:28+00:00",
+      "elapsed_seconds": 412433,
+      "active_window_seconds": 24630,
+      "user_turns": 48,
+      "assistant_turns": 48,
+      "input_tokens": 7890644,
+      "output_tokens": 141402,
+      "assistant_turns_with_input_usage": 44,
+      "assistant_turns_with_output_usage": 44,
+      "standalone_end_markers": {
+        "AIN-01": [
+          5
+        ],
+        "AIN-02": [
+          7
+        ],
+        "AIN-03": [
+          9
+        ],
+        "AIN-04": [
+          11
+        ],
+        "AIN-05": [
+          13
+        ],
+        "AIN-06": [
+          15
+        ],
+        "AIN-07": [
+          17
+        ],
+        "AIN-08": [
+          19
+        ],
+        "AIN-09": [
+          21
+        ],
+        "AIN-10": [
+          25,
+          55
+        ],
+        "AIN-11": [
+          29,
+          57
+        ],
+        "AIN-12": [
+          35
+        ],
+        "AIN-13": [
+          37,
+          63
+        ],
+        "AIN-14": [
+          43,
+          45
+        ],
+        "AIN-15": [
+          47,
+          65,
+          67
+        ],
+        "AIN-16": [
+          69
+        ],
+        "AIN-17": [
+          77
+        ],
+        "AIN-18": [
+          79
+        ],
+        "AIN-19": [
+          81,
+          83
+        ],
+        "AIN-20": [
+          85
+        ],
+        "AIN-21": [
+          87
+        ],
+        "AIN-22": [
+          89
+        ],
+        "AIN-24": [
+          93
+        ]
+      },
+      "repeat_end_markers": 7,
+      "compound_end_markers": {
+        "AIN-08/09": [
+          53
+        ]
+      },
+      "web_phase_turns": [
+        17,
+        19,
+        27,
+        49,
+        51
+      ]
+    }
+  },
+  "B": {
+    "source_sha256": "a19653adab109542a3230d153435e616ad8a93358800a7200d818e69f814bebb",
+    "history_turns": 173,
+    "conversation": {
+      "first_turn": 0,
+      "last_turn": 133,
+      "start_utc": "2026-12-02T15:54:05+00:00",
+      "end_utc": "2026-12-07T12:13:04+00:00",
+      "elapsed_seconds": 418739,
+      "active_window_seconds": 26477,
+      "user_turns": 67,
+      "assistant_turns": 67,
+      "input_tokens": 14478420,
+      "output_tokens": 300493,
+      "assistant_turns_with_input_usage": 66,
+      "assistant_turns_with_output_usage": 66,
+      "standalone_end_markers": {
+        "Ш-0": [
+          9
+        ],
+        "Ш-А": [
+          11
+        ],
+        "Ш-1": [
+          13
+        ],
+        "Ш-2": [
+          15
+        ]
+      },
+      "repeat_end_markers": 0,
+      "compound_end_markers": {},
+      "web_phase_turns": [
+        81,
+        83,
+        101,
+        133
+      ]
+    },
+    "a_in_window": {
+      "first_turn": 8,
+      "last_turn": 20,
+      "start_utc": "2026-12-03T10:26:20+00:00",
+      "end_utc": "2026-12-03T11:09:37+00:00",
+      "elapsed_seconds": 2597,
+      "active_window_seconds": 2597,
+      "user_turns": 7,
+      "assistant_turns": 6,
+      "input_tokens": 524093,
+      "output_tokens": 25645,
+      "assistant_turns_with_input_usage": 6,
+      "assistant_turns_with_output_usage": 6,
+      "standalone_end_markers": {
+        "Ш-0": [
+          9
+        ],
+        "Ш-А": [
+          11
+        ],
+        "Ш-1": [
+          13
+        ],
+        "Ш-2": [
+          15
+        ]
+      },
+      "repeat_end_markers": 0,
+      "compound_end_markers": {},
+      "web_phase_turns": []
+    }
+  },
+  "C": {
+    "source_sha256": "8df73c3a6c8fc50e9184bf951270fb94afa5721b95ece6d253b3ce6065695ccc",
+    "history_turns": 344,
+    "conversation": {
+      "first_turn": 0,
+      "last_turn": 271,
+      "start_utc": "2026-10-19T14:20:25+00:00",
+      "end_utc": "2026-12-02T15:05:02+00:00",
+      "elapsed_seconds": 3804277,
+      "active_window_seconds": 43861,
+      "user_turns": 136,
+      "assistant_turns": 136,
+      "input_tokens": 30570937,
+      "output_tokens": 398600,
+      "assistant_turns_with_input_usage": 133,
+      "assistant_turns_with_output_usage": 133,
+      "standalone_end_markers": {},
+      "repeat_end_markers": 0,
+      "compound_end_markers": {},
+      "web_phase_turns": [
+        1,
+        69,
+        87,
+        95,
+        101,
+        105,
+        115,
+        235
+      ]
+    }
+  }
+}
