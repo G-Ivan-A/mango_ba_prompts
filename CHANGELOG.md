@@ -13,6 +13,10 @@ temperature: 0.1
 
 ## Unreleased
 
+- Issue #518 / PR #520. [Отчёт руководству о подготовке ИИ-агента BCREQ](docs/report/2026-12-09-bcreq-agent-management-report.md)
+  за май–декабрь 2026 года. Метрики чатов, границы оценки эффекта,
+  план M4–M6 и порядок замера времени и стоимости пилота.
+
 - Issue #517 / PR #519. [Разбор трёх прогонов A-IN](docs/analysis/2026-12-09-bcreq-a-in-opencode-run-review.md)
   с агрегатами AI FinOps. [RFC-RT-004](docs/rfc/2026-12-runtime-a-in-source-and-completeness.md)
   предлагает ранний план источников и проверку полноты в OpenCode.
