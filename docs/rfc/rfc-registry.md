@@ -1,7 +1,7 @@
 ---
 status: draft
-version: 0.33
-updated: 2026-11-28
+version: 0.34
+updated: 2026-12-09
 ai-generated: true
 type: register
 scope: governance
@@ -360,6 +360,12 @@ BL-164, `deferred (triggered)` до оценки тендерного ТЗ.
 | [RFC-MR-001](2026-11-bcreq-machine-run-baseline.md) | Машинная база сравнения для прогона БА по задачам 1135 и 1137 | RUN-0090 и RUN-0091 — база сравнения, а не приёмка (`partial-success`, гейты `pending`, `ba_reviewed: false`); протокол сравнения с BL-157в с защитой от якоря; решения Р-МР-1…Р-МР-4; BL-170 — расхождение маршрута каталог ↔ БЗ; BL-171 — пакет правок после данных БА | [Issue #458](https://github.com/G-Ivan-A/mango_ba_prompts/issues/458) | proposed | [PR #459](https://github.com/G-Ivan-A/mango_ba_prompts/pull/459) |
 | [RFC-RT-002](2026-11-runtime-universal-agent-context.md) | Универсальный агентный контекст runtime (OpenCode-first) | Аудит As-Is скриптом в runtime: Г1 подтверждена и исполнена (`a4b1377`), Г2 частично (плоский `skills/` не находит ни один клиент), Г3 подтверждена; матрица клиентов (12 строк); `AGENTS.md` — `ACCESS_GAP` и навигация БЗ каналом компиляции; зеркало `.agents/skills/<имя>/SKILL.md`; без `agents/` и адаптеров; приём SSOT #492 одной передачей с картой 334 ссылок вне передачи; решения Р-RT-1…Р-RT-9; BL-184 `DONE`, BL-191, BL-192 | [runtime #25](https://github.com/G-Ivan-A/mango-ba-ai-runtime/issues/25), [манифест #492](../contracts/ssot-stage1-handoff-manifest.md) | proposed | [PR runtime #26](https://github.com/G-Ivan-A/mango-ba-ai-runtime/pull/26): скрипт аудита, лог и сторожа в `tests/` |
 | [RFC-RT-003](2026-11-runtime-ide-orchestrator.md) | IDE-слой runtime для этапа 2: оркестратор, гейты, MCP | Аудит готовности runtime к IDE (16 проверок RT на `main` `fe623c6b` и PR runtime #29): нет оркестратора, команд `/a-*`, карты гейтов, MCP, маршрута этапа 1 (исполняется RG-BCREQ-v1); ревизия #492, RFC-RT-002 (Р-RT-5 пересмотрена), BL-192, ADR-016, RFC-BCREQ-STEP-FORMAT-001 §6; разбор прогона 1143 — 56 проблем (A 19, B 16, C 21), критичны ложные допуски AIN-21 и Г-IN; оркестратор — агент OpenCode с субагентами, автономны только 14 технических шагов, журнал решений вне контекста, MCP только на чтение, песочница `work/`, миграция M0…M7 с откатом; решения Р-RT-10…Р-RT-21; [ADR-020](../adr/2026-11-adr-020-ide-orchestrator-runtime.md) `accepted`; BL-244; поправка 0.2 — решение владельца, карта гейтов `bcreq-ide-gates.json` с генератором, постановка BL-192 Э5 (раздел 11), BL-245 (M6); поправка 0.3 — постановка M2 «приём SSOT этапа 1» (раздел 12), манифест 0.2, карта ссылок (Р-RT-7 = 7а), Р-RT-22 на решении владельца, BL-246, BL-247 | [#506](https://github.com/G-Ivan-A/mango_ba_prompts/issues/506), прогон 1143 ([#505](https://github.com/G-Ivan-A/mango_ba_prompts/issues/505)); [решение владельца](https://github.com/G-Ivan-A/mango_ba_prompts/pull/508#issuecomment-7196820484) | `accepted` | [PR #508](https://github.com/G-Ivan-A/mango_ba_prompts/pull/508) (закрыт, инцидент репозитория), [PR #514](https://github.com/G-Ivan-A/mango_ba_prompts/pull/514): RFC, ADR, аудит, карта гейтов, `experiments/issue_506/`; Э5 — [PR runtime #30](https://github.com/G-Ivan-A/mango-ba-ai-runtime/pull/30); M2 — [PR #515](https://github.com/G-Ivan-A/mango_ba_prompts/pull/515), задача [runtime #31](https://github.com/G-Ivan-A/mango-ba-ai-runtime/issues/31) |
+
+## Запуск A-IN в OpenCode (issue #517)
+
+| RFC | Предложение | Основание | Статус | Постановка |
+| --- | --- | --- | --- | --- |
+| [RFC-RT-004](2026-12-runtime-a-in-source-and-completeness.md) | Ранний план источников, проверка полноты обоих маршрутов A-IN и AI FinOps в Stage 2; Р-RT-23…26 | [Три прогона и сравнение стиля](../analysis/2026-12-09-bcreq-a-in-opencode-run-review.md), [#517](https://github.com/G-Ivan-A/mango_ba_prompts/issues/517) | `proposed`, решение владельца ожидается | [ADR-021](../adr/2026-12-adr-021-runtime-a-in-evidence-gates.md#постановка-для-runtime), [PR #519](https://github.com/G-Ivan-A/mango_ba_prompts/pull/519) |
 
 ## Публикация промптов потока BCREQ (источник: issue #454)
 
